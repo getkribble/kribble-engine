@@ -1,0 +1,130 @@
+{
+  "info": {
+    "title": "Árvíztűrő tükörfúrógép",
+    "description": "",
+    "order": null,
+    "links": [],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Árvíztűrő tükörfúrógép",
+        "id": "árvíztűrő-tükörfúrógép",
+        "line": 1
+      },
+      {
+        "level": 2,
+        "text": "Same name",
+        "id": "same-name",
+        "line": 3
+      },
+      {
+        "level": 2,
+        "text": "Same name",
+        "id": "same-name-1",
+        "line": 5
+      },
+      {
+        "level": 3,
+        "text": "code and bold",
+        "id": "code-and-bold",
+        "line": 7
+      },
+      {
+        "level": 2,
+        "text": "2. Numbers & signs!",
+        "id": "2-numbers--signs",
+        "line": 9
+      }
+    ],
+    "text": "Árvíztűrő tükörfúrógép\nSame name\nSame name\ncode and bold\n2. Numbers & signs!"
+  },
+  "problems": [],
+  "syntaxRanges": [
+    {
+      "from": 0,
+      "to": 24,
+      "kind": "heading",
+      "level": 1
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "kind": "markup"
+    },
+    {
+      "from": 26,
+      "to": 38,
+      "kind": "heading",
+      "level": 2
+    },
+    {
+      "from": 26,
+      "to": 29,
+      "kind": "markup"
+    },
+    {
+      "from": 40,
+      "to": 52,
+      "kind": "heading",
+      "level": 2
+    },
+    {
+      "from": 40,
+      "to": 43,
+      "kind": "markup"
+    },
+    {
+      "from": 54,
+      "to": 77,
+      "kind": "heading",
+      "level": 3
+    },
+    {
+      "from": 54,
+      "to": 58,
+      "kind": "markup"
+    },
+    {
+      "from": 58,
+      "to": 64,
+      "kind": "code"
+    },
+    {
+      "from": 58,
+      "to": 59,
+      "kind": "markup"
+    },
+    {
+      "from": 63,
+      "to": 64,
+      "kind": "markup"
+    },
+    {
+      "from": 69,
+      "to": 77,
+      "kind": "bold"
+    },
+    {
+      "from": 69,
+      "to": 71,
+      "kind": "markup"
+    },
+    {
+      "from": 75,
+      "to": 77,
+      "kind": "markup"
+    },
+    {
+      "from": 79,
+      "to": 101,
+      "kind": "heading",
+      "level": 2
+    },
+    {
+      "from": 79,
+      "to": 82,
+      "kind": "markup"
+    }
+  ],
+  "codeColours": []
+}

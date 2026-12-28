@@ -1,0 +1,6 @@
+html { background: var(--page-background); }
+body { margin: 0; }
+body > .page { box-sizing: border-box; max-width: calc(var(--page-width, 52rem) + 4rem); min-height: 100vh; margin: 0 auto; padding: 2rem 2rem 50vh; }
+
+/* No bar at the top covers a heading. */
+body > .page :is(h1, h2, h3, h4, h5, h6) { scroll-margin-top: 1rem; }

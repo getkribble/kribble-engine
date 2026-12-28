@@ -1,0 +1,47 @@
+{
+  "info": {
+    "title": "The heading",
+    "description": "What the page is about",
+    "order": 2,
+    "links": [],
+    "headings": [
+      {
+        "level": 1,
+        "text": "The heading",
+        "id": "the-heading",
+        "line": 8
+      }
+    ],
+    "text": "The heading\nText.",
+    "other": {
+      "title": "Another title",
+      "icon": "🎯",
+      "owner": "Quality team"
+    }
+  },
+  "problems": [],
+  "syntaxRanges": [
+    {
+      "from": 0,
+      "to": 102,
+      "kind": "settings"
+    },
+    {
+      "from": 103,
+      "to": 116,
+      "kind": "heading",
+      "level": 1
+    },
+    {
+      "from": 103,
+      "to": 105,
+      "kind": "markup"
+    },
+    {
+      "from": 118,
+      "to": 123,
+      "kind": "paragraph"
+    }
+  ],
+  "codeColours": []
+}

@@ -1,0 +1,381 @@
+{
+  "info": {
+    "title": "Markdown",
+    "description": "Bold, italic, gone, code, a link, a safe one and an unsafe one.",
+    "order": null,
+    "links": [
+      "_assets/a.png",
+      "guides/a.md"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Markdown",
+        "id": "markdown",
+        "line": 1
+      }
+    ],
+    "text": "Markdown\nBold, italic, gone, code, a link, a safe one and an unsafe one.\nOne\ndone\nopen\nTwo\nA quote of two lines\nLeft\nMiddle\nRight\na | b\nc\n1\nA picture\nRaw HTML is text.\n\nhttps://example.com"
+  },
+  "problems": [],
+  "syntaxRanges": [
+    {
+      "from": 0,
+      "to": 10,
+      "kind": "heading",
+      "level": 1
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "kind": "markup"
+    },
+    {
+      "from": 12,
+      "to": 152,
+      "kind": "paragraph"
+    },
+    {
+      "from": 12,
+      "to": 20,
+      "kind": "bold"
+    },
+    {
+      "from": 12,
+      "to": 14,
+      "kind": "markup"
+    },
+    {
+      "from": 18,
+      "to": 20,
+      "kind": "markup"
+    },
+    {
+      "from": 22,
+      "to": 30,
+      "kind": "italic"
+    },
+    {
+      "from": 22,
+      "to": 23,
+      "kind": "markup"
+    },
+    {
+      "from": 29,
+      "to": 30,
+      "kind": "markup"
+    },
+    {
+      "from": 32,
+      "to": 40,
+      "kind": "strike"
+    },
+    {
+      "from": 32,
+      "to": 34,
+      "kind": "markup"
+    },
+    {
+      "from": 38,
+      "to": 40,
+      "kind": "markup"
+    },
+    {
+      "from": 42,
+      "to": 48,
+      "kind": "code"
+    },
+    {
+      "from": 42,
+      "to": 43,
+      "kind": "markup"
+    },
+    {
+      "from": 47,
+      "to": 48,
+      "kind": "markup"
+    },
+    {
+      "from": 52,
+      "to": 75,
+      "kind": "link",
+      "name": "guides/a.md#top"
+    },
+    {
+      "from": 52,
+      "to": 53,
+      "kind": "markup"
+    },
+    {
+      "from": 53,
+      "to": 57,
+      "kind": "link-text"
+    },
+    {
+      "from": 57,
+      "to": 75,
+      "kind": "markup"
+    },
+    {
+      "from": 79,
+      "to": 110,
+      "kind": "link",
+      "name": "https://example.com"
+    },
+    {
+      "from": 79,
+      "to": 80,
+      "kind": "markup"
+    },
+    {
+      "from": 80,
+      "to": 88,
+      "kind": "link-text"
+    },
+    {
+      "from": 88,
+      "to": 110,
+      "kind": "markup"
+    },
+    {
+      "from": 118,
+      "to": 151,
+      "kind": "link",
+      "name": "javascript:alert(1)"
+    },
+    {
+      "from": 118,
+      "to": 119,
+      "kind": "markup"
+    },
+    {
+      "from": 119,
+      "to": 129,
+      "kind": "link-text"
+    },
+    {
+      "from": 129,
+      "to": 151,
+      "kind": "markup"
+    },
+    {
+      "from": 154,
+      "to": 156,
+      "kind": "item",
+      "level": 1,
+      "name": "ordered"
+    },
+    {
+      "from": 157,
+      "to": 160,
+      "kind": "paragraph"
+    },
+    {
+      "from": 164,
+      "to": 165,
+      "kind": "item",
+      "level": 2
+    },
+    {
+      "from": 166,
+      "to": 174,
+      "kind": "paragraph"
+    },
+    {
+      "from": 166,
+      "to": 169,
+      "kind": "task",
+      "name": "done"
+    },
+    {
+      "from": 178,
+      "to": 179,
+      "kind": "item",
+      "level": 2
+    },
+    {
+      "from": 180,
+      "to": 188,
+      "kind": "paragraph"
+    },
+    {
+      "from": 180,
+      "to": 183,
+      "kind": "task"
+    },
+    {
+      "from": 189,
+      "to": 191,
+      "kind": "item",
+      "level": 1,
+      "name": "ordered"
+    },
+    {
+      "from": 192,
+      "to": 195,
+      "kind": "paragraph"
+    },
+    {
+      "from": 197,
+      "to": 221,
+      "kind": "quote"
+    },
+    {
+      "from": 197,
+      "to": 199,
+      "kind": "markup"
+    },
+    {
+      "from": 199,
+      "to": 221,
+      "kind": "paragraph"
+    },
+    {
+      "from": 206,
+      "to": 209,
+      "kind": "line-wrap"
+    },
+    {
+      "from": 207,
+      "to": 209,
+      "kind": "markup"
+    },
+    {
+      "from": 223,
+      "to": 293,
+      "kind": "table",
+      "drawn": true
+    },
+    {
+      "from": 223,
+      "to": 230,
+      "kind": "cell",
+      "name": "header",
+      "alignment": "left"
+    },
+    {
+      "from": 230,
+      "to": 239,
+      "kind": "cell",
+      "name": "header",
+      "alignment": "center"
+    },
+    {
+      "from": 239,
+      "to": 247,
+      "kind": "cell",
+      "name": "header",
+      "alignment": "right"
+    },
+    {
+      "from": 247,
+      "to": 248,
+      "kind": "row-end",
+      "name": "header"
+    },
+    {
+      "from": 249,
+      "to": 256,
+      "kind": "cell",
+      "name": "dashes",
+      "alignment": "left"
+    },
+    {
+      "from": 256,
+      "to": 264,
+      "kind": "cell",
+      "name": "dashes",
+      "alignment": "center"
+    },
+    {
+      "from": 264,
+      "to": 271,
+      "kind": "cell",
+      "name": "dashes",
+      "alignment": "right"
+    },
+    {
+      "from": 271,
+      "to": 272,
+      "kind": "row-end",
+      "name": "dashes"
+    },
+    {
+      "from": 273,
+      "to": 284,
+      "kind": "cell",
+      "alignment": "left"
+    },
+    {
+      "from": 275,
+      "to": 283,
+      "kind": "code"
+    },
+    {
+      "from": 275,
+      "to": 276,
+      "kind": "markup"
+    },
+    {
+      "from": 282,
+      "to": 283,
+      "kind": "markup"
+    },
+    {
+      "from": 284,
+      "to": 288,
+      "kind": "cell",
+      "alignment": "center"
+    },
+    {
+      "from": 288,
+      "to": 292,
+      "kind": "cell",
+      "alignment": "right"
+    },
+    {
+      "from": 292,
+      "to": 293,
+      "kind": "row-end"
+    },
+    {
+      "from": 295,
+      "to": 337,
+      "kind": "paragraph"
+    },
+    {
+      "from": 295,
+      "to": 337,
+      "kind": "image",
+      "name": "_assets/a.png",
+      "title": "A picture"
+    },
+    {
+      "from": 339,
+      "to": 393,
+      "kind": "paragraph"
+    },
+    {
+      "from": 395,
+      "to": 398,
+      "kind": "divider"
+    },
+    {
+      "from": 400,
+      "to": 419,
+      "kind": "paragraph"
+    },
+    {
+      "from": 400,
+      "to": 419,
+      "kind": "link",
+      "name": "https://example.com"
+    },
+    {
+      "from": 400,
+      "to": 419,
+      "kind": "link-text"
+    }
+  ],
+  "codeColours": []
+}

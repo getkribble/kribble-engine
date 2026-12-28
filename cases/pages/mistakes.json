@@ -1,0 +1,122 @@
+{
+  "info": {
+    "title": "mistakes",
+    "description": "A stray closing line comes first.",
+    "order": null,
+    "links": [],
+    "headings": [],
+    "text": "A stray closing line comes first.\nAn unknown block shows its content.\nNever closed\n[!INFO] There is no such callout.",
+    "other": {
+      "title": "Mistakes"
+    }
+  },
+  "problems": [
+    {
+      "line": 4,
+      "message": "Start the page with its name, such as # Backup policy."
+    },
+    {
+      "line": 6,
+      "message": "There is no open block for this ::: to close."
+    },
+    {
+      "line": 8,
+      "message": "There is no block called “tab”."
+    },
+    {
+      "line": 12,
+      "message": "There is no block called “unknown”."
+    },
+    {
+      "line": 12,
+      "message": "This block is never closed. Add a line with ::: where it ends."
+    },
+    {
+      "line": 15,
+      "message": "There is no callout called “info”. The callouts are note, tip, important, warning and caution."
+    }
+  ],
+  "syntaxRanges": [
+    {
+      "from": 0,
+      "to": 23,
+      "kind": "settings"
+    },
+    {
+      "from": 24,
+      "to": 57,
+      "kind": "paragraph"
+    },
+    {
+      "from": 64,
+      "to": 110,
+      "kind": "block",
+      "name": "tab"
+    },
+    {
+      "from": 64,
+      "to": 70,
+      "kind": "block-open",
+      "name": "tab"
+    },
+    {
+      "from": 71,
+      "to": 106,
+      "kind": "paragraph"
+    },
+    {
+      "from": 107,
+      "to": 110,
+      "kind": "block-close"
+    },
+    {
+      "from": 112,
+      "to": 179,
+      "kind": "block",
+      "name": "unknown"
+    },
+    {
+      "from": 112,
+      "to": 122,
+      "kind": "block-open",
+      "name": "unknown"
+    },
+    {
+      "from": 123,
+      "to": 139,
+      "kind": "heading",
+      "level": 3
+    },
+    {
+      "from": 123,
+      "to": 127,
+      "kind": "markup"
+    },
+    {
+      "from": 141,
+      "to": 178,
+      "kind": "quote"
+    },
+    {
+      "from": 141,
+      "to": 143,
+      "kind": "markup"
+    },
+    {
+      "from": 143,
+      "to": 178,
+      "kind": "paragraph"
+    },
+    {
+      "from": 150,
+      "to": 153,
+      "kind": "line-wrap"
+    },
+    {
+      "from": 151,
+      "to": 153,
+      "kind": "markup"
+    }
+  ],
+  "codeColours": []
+}

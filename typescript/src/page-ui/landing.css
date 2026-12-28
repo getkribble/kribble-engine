@@ -1,0 +1,18 @@
+.landing { max-width: 72rem; margin: 0 auto; padding: 4rem 2rem 2rem; }
+.landing .hero { display: flex; align-items: center; justify-content: space-between; gap: 3rem; margin-bottom: 3.5rem; }
+.landing .hero-words { max-width: 44rem; }
+.landing h1 { margin: 0 0 1rem; font-size: clamp(2.25rem, 6vw, 3.75rem); line-height: 1.1; }
+.landing .hero-text { font-size: 1.15rem; line-height: 1.65; color: var(--page-muted); }
+.landing .hero-buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0 0; }
+.landing .hero-buttons a { padding: 0.6rem 1.25rem; border: 1px solid var(--page-line); border-radius: 0.6rem; font-weight: 550; text-decoration: none; color: var(--page-text); transition: border-color 0.15s, opacity 0.15s; }
+.landing .hero-buttons a:hover { border-color: var(--page-muted); }
+.landing .hero-buttons a:first-child { border-color: transparent; background: var(--page-text); color: var(--page-background); }
+.landing .hero-buttons a:first-child:hover { opacity: 0.85; }
+.landing .hero-picture { flex: 0 1 24rem; min-width: 0; max-height: 22rem; object-fit: contain; }
+.landing .cards { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.25rem; }
+
+@media (max-width: 760px) {
+  .landing { padding: 2.5rem 1.5rem 1rem; }
+  .landing .hero { flex-direction: column-reverse; align-items: flex-start; gap: 1.5rem; margin-bottom: 2.5rem; }
+  .landing .hero-picture { flex: none; max-width: 100%; max-height: 12rem; }
+}

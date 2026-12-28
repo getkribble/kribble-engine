@@ -1,0 +1,47 @@
+{
+  "name": "@kribble/engine",
+  "version": "0.1.0",
+  "description": "Markdown with custom blocks, rendered as HTML, Word documents and websites.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/getkribble/kribble-engine.git", "directory": "typescript" },
+  "type": "module",
+  "sideEffects": ["*.css"],
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./added-blocks": { "types": "./dist/blocks/added-blocks.d.ts", "default": "./dist/blocks/added-blocks.js" },
+    "./blocks": { "types": "./dist/blocks/index.d.ts", "default": "./dist/blocks/index.js" },
+    "./docx": { "types": "./dist/docx/index.d.ts", "default": "./dist/docx/index.js" },
+    "./language-server": {
+      "types": "./dist/language-server/language-server.d.ts",
+      "default": "./dist/language-server/language-server.js"
+    },
+    "./page-folder": { "types": "./dist/page-folder/index.d.ts", "default": "./dist/page-folder/index.js" },
+    "./page-ui": { "types": "./dist/page-ui/index.d.ts", "default": "./dist/page-ui/index.js" },
+    "./page-ui/live-page": { "types": "./dist/page-ui/live-page.d.ts", "default": "./dist/page-ui/live-page.js" },
+    "./page-ui/*.css": "./src/page-ui/*.css",
+    "./program-folder": { "types": "./dist/program-folder.d.ts", "default": "./dist/program-folder.js" },
+    "./site": { "types": "./dist/site/index.d.ts", "default": "./dist/site/index.js" },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "assets", "src/page-ui/*.css"],
+  "scripts": {
+    "build": "node -e \"fs.rmSync('dist', { recursive: true, force: true })\" && tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch",
+    "test": "tsc && vitest run",
+    "prepack": "pnpm build"
+  },
+  "dependencies": {
+    "@lezer/common": "^1.5.7",
+    "@lezer/markdown": "^1.8.3",
+    "@shikijs/primitive": "^4.8.2",
+    "character-entities": "^2.0.2",
+    "fflate": "^0.8.4",
+    "sharp": "^0.35.6",
+    "shiki": "^4.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

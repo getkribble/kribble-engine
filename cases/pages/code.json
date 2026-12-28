@@ -1,0 +1,61 @@
+{
+  "info": {
+    "title": "Code",
+    "description": "",
+    "order": null,
+    "links": [],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Code",
+        "id": "code",
+        "line": 1
+      }
+    ],
+    "text": "Code\nconst greeting = 'hello' // a comment\n<tag> & \"text\""
+  },
+  "problems": [],
+  "syntaxRanges": [
+    {
+      "from": 0,
+      "to": 6,
+      "kind": "heading",
+      "level": 1
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "kind": "markup"
+    },
+    {
+      "from": 8,
+      "to": 68,
+      "kind": "code-block",
+      "name": "ts",
+      "title": "src/hello.ts"
+    },
+    {
+      "from": 70,
+      "to": 108,
+      "kind": "code-block",
+      "name": "unknown-language"
+    }
+  ],
+  "codeColours": [
+    {
+      "from": 27,
+      "to": 32,
+      "class": "code-keyword"
+    },
+    {
+      "from": 44,
+      "to": 51,
+      "class": "code-string"
+    },
+    {
+      "from": 52,
+      "to": 64,
+      "class": "code-comment"
+    }
+  ]
+}
