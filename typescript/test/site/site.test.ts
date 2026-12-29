@@ -170,6 +170,21 @@ test('a folder whose page has only a title opens its first page', async () => {
   ])
 })
 
+test("a section starts with the folder's own page, whatever its order", async () => {
+  const site = await prepare({
+    'site.json': '{"title":"Docs","nav":[{"folder":"levels"}]}',
+    'index.md': '---\norder: 9\n---\n# Home\nx',
+    'start.md': '---\norder: 1\n---\n# Start\nx',
+    'levels/index.md': '---\norder: 3\n---\n# Levels\nx',
+    'levels/config/index.md': '---\norder: 2\n---\n# Configuration',
+    'levels/config/main.md': '# Main config\nx',
+  })
+  const { top, side } = site.content.languages[0]!
+  expect(top).toEqual([{ text: 'Levels', link: '/levels/', section: '/levels/' }])
+  expect(side['/']!.map((item) => item.text)).toEqual(['Home', 'Start'])
+  expect(side['/levels/']!.map((item) => item.text)).toEqual(['Levels', 'Configuration'])
+})
+
 test('the theme of other people is left out', async () => {
   const site = await prepare({ 'a.md': 'x', '_site/theme.ts': 'evil()' })
   expect(site.has('custom')).toBe(false)

@@ -32,11 +32,11 @@ export function buildSidebar(pages: SitePages, topFolder: string): SidebarItem[]
 
     const isPageOfTop = isFolderPage && parent === top
     if (isPageOfTop && hasOnlyTitle(page) && pages.size > 1) continue
-    // Pages and folders without an order come after the others. A folder's own page comes first.
-    const defaultOrder = isPageOfTop ? -Infinity : Infinity
+    // The order of a folder's own page is the position of the folder, so inside the folder it always comes first.
+    // Pages and folders without an order come after the others.
     const entry = isFolderPage && !isPageOfTop ? parent : getChild(parent, fileName)
     entry.item = { text: info.title, link: '/' + address }
-    entry.order = info.order ?? defaultOrder
+    entry.order = isPageOfTop ? -Infinity : (info.order ?? Infinity)
     entry.hasOnlyTitle = hasOnlyTitle(page)
   }
   return getSidebarItems(top)
