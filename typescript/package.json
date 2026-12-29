@@ -1,6 +1,6 @@
 {
   "name": "@kribble/engine",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Markdown with custom blocks, rendered as HTML, Word documents and websites.",
   "license": "MIT",
   "repository": { "type": "git", "url": "git+https://github.com/getkribble/kribble-engine.git", "directory": "typescript" },
